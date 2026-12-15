@@ -1,0 +1,1 @@
+Open index.html after extracting the ZIP. For GitHub Pages, upload all files to a repository and enable Pages. Review external profile links, publication statuses and DOI metadata before publishing. CV is the original supplied PDF.
